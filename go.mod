@@ -6,8 +6,8 @@ require (
 	github.com/manifoldco/promptui v0.9.0
 	github.com/nekrassov01/logger v0.1.1
 	github.com/nekrassov01/mintab v0.1.4
-	github.com/urfave/cli/v3 v3.8.0
-	golang.org/x/sync v0.20.0
+	github.com/urfave/cli/v3 v3.9.0
+	golang.org/x/sync v0.21.0
 )
 
 require (
